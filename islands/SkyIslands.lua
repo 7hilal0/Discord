@@ -28,6 +28,7 @@ return function()
 	local function part(props, parent)
 		local p = Instance.new("Part")
 		p.Anchored = true
+		p.Locked = true -- so a stray touch in Studio can't drag it off the island
 		p.TopSurface = Enum.SurfaceType.Smooth
 		p.BottomSurface = Enum.SurfaceType.Smooth
 		for k, v in pairs(props) do p[k] = v end
