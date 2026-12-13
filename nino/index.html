@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رسالة حب</title>
+<meta name="claude:search" content="صفحة رسالة حب بالعربية باسم نينو بألوان أخضر وبنفسجي: اسم كبير على قلب ثلاثي الأبعاد بيلف وينبض وورقة رسالة تظهر بلمسة. A green and purple Arabic love-letter page with a big name on a rotating, beating 3D heart; tap to reveal the letter, with floating hearts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e6dbff;--bg2:#c6f3d6;--ink:#2a1450;--pink:#7b3fe4;--deep:#23935a;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100svh;background:linear-gradient(160deg,var(--bg),var(--bg2));color:var(--ink);font:18px/1.9 Tajawal,sans-serif;overflow-x:clip;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 16px;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.h{position:absolute;bottom:-40px;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-115vh) rotate(-20deg);opacity:0}}
+#big{position:relative;z-index:1;border:0;background:none;padding:0;cursor:pointer;width:min(340px,82vw);aspect-ratio:1;display:grid;place-items:center;touch-action:pan-y;transition:width .5s}
+#big.flatmode{animation:beat 1.4s ease-in-out infinite}
+#c3d{position:absolute;inset:0;width:100%;height:100%;display:none;filter:drop-shadow(0 22px 30px #2a145055)}
+#big.webgl #c3d{display:block}#big.webgl #flat{display:none}
+#big svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 18px 30px #7b3fe455)}
+#big span{position:relative;font-family:Lalezar,sans-serif;font-size:clamp(64px,18vw,96px);color:#fff;line-height:1;margin-top:-8%;text-shadow:0 4px 0 #4b1d9e}
+#big:focus-visible{outline:3px solid var(--deep);outline-offset:6px;border-radius:50%}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.08)}30%{transform:scale(1)}45%{transform:scale(1.05)}}
+.tap{position:relative;z-index:1;margin:14px 0 0;color:var(--deep);font-weight:700}
+</style>
+<div id="sky"></div>
+<button id="big" aria-label="افتح الرسالة">
+<canvas id="c3d" aria-hidden="true"></canvas>
+<svg id="flat" viewBox="0 0 100 92" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9d6bff"/><stop offset="1" stop-color="#2fbf71"/></linearGradient></defs><path d="M50 88C20 66 2 48 2 28 2 13 13 3 27 3c10 0 18 6 23 14C55 9 63 3 73 3c14 0 25 10 25 25 0 20-18 38-48 60z" fill="url(#g)"/></svg>
+<span>نينو</span>
+</button>
+<p class="tap" id="tap">اكبس على القلب ❤</p>
+
+<style>
+#letter{position:relative;z-index:2;width:min(560px,100%);margin-top:26px;background:var(--card);border-radius:24px;padding:clamp(24px,6vw,44px);box-shadow:0 20px 50px #7b3fe433;display:none;animation:pop .7s cubic-bezier(.2,1.4,.4,1) both;text-align:right}
+@keyframes pop{from{opacity:0;transform:scale(.85) translateY(30px)}}
+#letter h2{font-family:Lalezar,sans-serif;font-weight:400;font-size:clamp(40px,10vw,56px);color:var(--pink);margin:0 0 10px;line-height:1.1;text-align:center}
+#letter p{margin:0 0 14px;font-size:clamp(17px,4.4vw,19px)}
+#letter .sign{text-align:center;font-family:Lalezar,sans-serif;font-size:30px;color:var(--deep);margin:20px 0 0}
+.more{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+.more button{font:700 17px Tajawal,sans-serif;min-height:46px;padding:6px 24px;border-radius:999px;border:0;background:var(--pink);color:#fff;cursor:pointer;box-shadow:0 6px 0 #4b1d9e;transition:transform .15s}
+.more button:active{transform:translateY(3px);box-shadow:0 3px 0 #4b1d9e}
+.more button.alt{background:#dcf7e6;color:var(--deep);box-shadow:0 6px 0 #9fdcb8}
+.more button:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+#ans{text-align:center;font-family:Lalezar,sans-serif;font-size:30px;color:var(--pink);min-height:1.2em;margin-top:16px}
+</style>
+<article id="letter" aria-live="polite">
+<h2>نينو</h2>
+<p>من يوم ما عرفتك والدنيا صارت أحلى. صرت أصحى الصبح وأول شي بفكر فيه هو إنت، وآخر شي قبل ما أنام كمان إنت.</p>
+<p>ضحكتك بتنسّيني كل تعبي، وكلامك بيريّح قلبي حتى لو كان يومي صعب. معك بحس إني بمكاني الصح.</p>
+<p>ما بعرف أكتب كلام كبير، بس بعرف إني بحبك… وبحبك أكتر من أي كلمة ممكن تنكتب.</p>
+<p>شكرًا لأنك موجود، وشكرًا لأنك إنت.</p>
+<p class="sign">بحبك ❤</p>
+<div class="more">
+<button id="yes">وأنا كمان بحبك</button>
+<button id="no" class="alt">لا</button>
+</div>
+<div id="ans"></div>
+</article>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const B=document.getElementById('big');
+try{
+if(!window.THREE)throw 0;
+const cv=document.getElementById('c3d');
+const R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(38,1,1,500);C.position.set(0,0,54);
+const s=new THREE.Shape();
+s.moveTo(5,5);s.bezierCurveTo(5,5,4,0,0,0);s.bezierCurveTo(-6,0,-6,7,-6,7);s.bezierCurveTo(-6,11,-3,15.4,5,19);s.bezierCurveTo(12,15.4,16,11,16,7);s.bezierCurveTo(16,7,16,0,10,0);s.bezierCurveTo(7,0,5,5,5,5);
+const g=new THREE.ExtrudeGeometry(s,{depth:5,bevelEnabled:true,bevelThickness:3,bevelSize:2.2,bevelSegments:12,curveSegments:40});
+g.center();g.rotateZ(Math.PI);
+const p=g.attributes.position,n=p.count;g.computeBoundingBox();
+const lo=g.boundingBox.min.y,hi=g.boundingBox.max.y,top=new THREE.Color('#9d6bff'),bot=new THREE.Color('#2fbf71'),col=[],tmp=new THREE.Color();
+for(let i=0;i<n;i++){tmp.copy(bot).lerp(top,(p.getY(i)-lo)/(hi-lo));col.push(tmp.r,tmp.g,tmp.b)}
+g.setAttribute('color',new THREE.Float32BufferAttribute(col,3));
+const M=new THREE.Mesh(g,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.28,metalness:.15}));
+M.position.y=1.5;S.add(M);
+S.add(new THREE.AmbientLight(0xffffff,.55));
+const d=new THREE.DirectionalLight(0xffffff,.9);d.position.set(-20,30,40);S.add(d);
+const pl=new THREE.PointLight(0xc9a8ff,.8,200);pl.position.set(25,-10,30);S.add(pl);
+function size(){const w=B.clientWidth;R.setSize(w,w,false);C.aspect=1;C.updateProjectionMatrix()}
+const ro=new ResizeObserver(size);ro.observe(B);size();
+let drag=0,vel=0,down=false,lx=0;
+B.addEventListener('pointerdown',e=>{down=true;lx=e.clientX});
+addEventListener('pointermove',e=>{if(!down)return;vel=(e.clientX-lx)*.01;drag+=vel;lx=e.clientX});
+addEventListener('pointerup',()=>down=false);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){const t=(now-t0)/1000;if(!down){vel*=.95;drag+=vel}
+M.rotation.y=drag+(still?.35:Math.sin(t*1.1)*.55);M.rotation.x=still?0:Math.sin(t*.8)*.12;
+const b=t%1.4,k=still?1:1+.07*Math.exp(-((b-.2)**2)/.005)+.045*Math.exp(-((b-.6)**2)/.005);M.scale.setScalar(k);
+R.render(S,C);if(!still)requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+B.classList.add('webgl');
+}catch(e){B.classList.add('flatmode')}
+}
+</script>
+<script>
+{
+const sky=document.getElementById('sky'),big=document.getElementById('big'),letter=document.getElementById('letter'),tap=document.getElementById('tap'),ans=document.getElementById('ans'),no=document.getElementById('no');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const marks=['❤','💕','💗','💖','✨'];
+function heart(){if(calm)return;const h=document.createElement('span');h.className='h';h.textContent=marks[Math.floor(Math.random()*marks.length)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*24)+'px';h.style.animationDuration=(6+Math.random()*6)+'s';sky.appendChild(h);setTimeout(()=>h.remove(),12500)}
+setInterval(heart,650);
+function burst(n){for(let i=0;i<n;i++)setTimeout(heart,i*50)}
+big.addEventListener('click',()=>{burst(25);tap.style.display='none';letter.style.display='block';big.style.width='min(200px,50vw)';letter.scrollIntoView({behavior:'smooth',block:'start'})});
+document.getElementById('yes').addEventListener('click',()=>{ans.textContent='نينو قلبي 🥰';burst(40)});
+const replies=['متأكد؟ 🥺','فكّر مرة كمان…','الزر غلطان أكيد','ما في خيار "لا" 😅'];let k=0;
+no.addEventListener('click',()=>{ans.textContent=replies[k%replies.length];k++;no.style.transform=`translate(${(Math.random()-.5)*120}px,${(Math.random()-.5)*60}px)`;if(k>=4)no.style.display='none'});
+}
+</script>
+</body>
+</html>
