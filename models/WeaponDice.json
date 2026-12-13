@@ -1,0 +1,463 @@
+{
+ "name": "WeaponDice",
+ "parts": [
+  {
+   "name": "Die",
+   "shape": "Block",
+   "size": [
+    4,
+    4,
+    4
+   ],
+   "position": [
+    0,
+    2.2,
+    -14
+   ],
+   "rotation": [
+    0,
+    30,
+    0
+   ],
+   "color": [
+    208,
+    20,
+    20
+   ],
+   "material": "SmoothPlastic",
+   "transparency": 0.18,
+   "reflectance": 0.08,
+   "anchored": false,
+   "clickDetector": {
+    "maxDistance": 40
+   },
+   "surfaceGuis": [
+    {
+     "name": "Icon_sword",
+     "face": "Top",
+     "canvas": [
+      200,
+      200
+     ],
+     "frames": [
+      {
+       "size": [
+        200,
+        200
+       ],
+       "pos": [
+        0,
+        0
+       ],
+       "rot": 45,
+       "invisible": true,
+       "children": [
+        {
+         "size": [
+          22,
+          120
+         ],
+         "pos": [
+          0,
+          -25
+         ]
+        },
+        {
+         "size": [
+          22,
+          22
+         ],
+         "pos": [
+          0,
+          -85
+         ],
+         "rot": 45
+        },
+        {
+         "size": [
+          80,
+          12
+         ],
+         "pos": [
+          0,
+          40
+         ],
+         "round": 3
+        },
+        {
+         "size": [
+          10,
+          32
+         ],
+         "pos": [
+          0,
+          62
+         ]
+        },
+        {
+         "size": [
+          18,
+          18
+         ],
+         "pos": [
+          0,
+          82
+         ],
+         "round": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Icon_arrow",
+     "face": "Bottom",
+     "canvas": [
+      200,
+      200
+     ],
+     "frames": [
+      {
+       "size": [
+        200,
+        200
+       ],
+       "pos": [
+        0,
+        0
+       ],
+       "rot": 45,
+       "invisible": true,
+       "children": [
+        {
+         "size": [
+          7,
+          150
+         ],
+         "pos": [
+          0,
+          5
+         ]
+        },
+        {
+         "size": [
+          26,
+          26
+         ],
+         "pos": [
+          0,
+          -72
+         ],
+         "rot": 45
+        },
+        {
+         "size": [
+          8,
+          30
+         ],
+         "pos": [
+          -10,
+          70
+         ],
+         "rot": -35,
+         "round": 2
+        },
+        {
+         "size": [
+          8,
+          30
+         ],
+         "pos": [
+          10,
+          70
+         ],
+         "rot": 35,
+         "round": 2
+        },
+        {
+         "size": [
+          8,
+          30
+         ],
+         "pos": [
+          -10,
+          52
+         ],
+         "rot": -35,
+         "round": 2
+        },
+        {
+         "size": [
+          8,
+          30
+         ],
+         "pos": [
+          10,
+          52
+         ],
+         "rot": 35,
+         "round": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Icon_shield",
+     "face": "Right",
+     "canvas": [
+      200,
+      200
+     ],
+     "frames": [
+      {
+       "size": [
+        200,
+        200
+       ],
+       "pos": [
+        0,
+        0
+       ],
+       "invisible": true,
+       "children": [
+        {
+         "size": [
+          120,
+          80
+         ],
+         "pos": [
+          0,
+          -35
+         ],
+         "round": 8
+        },
+        {
+         "size": [
+          86,
+          86
+         ],
+         "pos": [
+          0,
+          15
+         ],
+         "rot": 45,
+         "round": 10
+        },
+        {
+         "size": [
+          10,
+          135
+         ],
+         "pos": [
+          0,
+          -2
+         ],
+         "color": [
+          208,
+          20,
+          20
+         ]
+        },
+        {
+         "size": [
+          96,
+          10
+         ],
+         "pos": [
+          0,
+          -30
+         ],
+         "color": [
+          208,
+          20,
+          20
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Icon_spear",
+     "face": "Left",
+     "canvas": [
+      200,
+      200
+     ],
+     "frames": [
+      {
+       "size": [
+        200,
+        200
+       ],
+       "pos": [
+        0,
+        0
+       ],
+       "rot": -45,
+       "invisible": true,
+       "children": [
+        {
+         "size": [
+          8,
+          150
+         ],
+         "pos": [
+          0,
+          25
+         ]
+        },
+        {
+         "size": [
+          18,
+          7
+         ],
+         "pos": [
+          0,
+          -50
+         ],
+         "round": 2
+        },
+        {
+         "size": [
+          30,
+          64
+         ],
+         "pos": [
+          0,
+          -85
+         ],
+         "round": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Icon_axe",
+     "face": "Back",
+     "canvas": [
+      200,
+      200
+     ],
+     "frames": [
+      {
+       "size": [
+        200,
+        200
+       ],
+       "pos": [
+        0,
+        0
+       ],
+       "rot": 22,
+       "invisible": true,
+       "children": [
+        {
+         "size": [
+          10,
+          175
+         ],
+         "pos": [
+          0,
+          5
+         ],
+         "round": 4
+        },
+        {
+         "size": [
+          70,
+          80
+         ],
+         "pos": [
+          35,
+          -50
+         ],
+         "round": 30
+        },
+        {
+         "size": [
+          40,
+          80
+         ],
+         "pos": [
+          25,
+          -50
+         ],
+         "round": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Icon_hammer",
+     "face": "Front",
+     "canvas": [
+      200,
+      200
+     ],
+     "frames": [
+      {
+       "size": [
+        200,
+        200
+       ],
+       "pos": [
+        0,
+        0
+       ],
+       "rot": 45,
+       "invisible": true,
+       "children": [
+        {
+         "size": [
+          11,
+          130
+         ],
+         "pos": [
+          0,
+          25
+         ],
+         "round": 4
+        },
+        {
+         "size": [
+          95,
+          48
+         ],
+         "pos": [
+          0,
+          -55
+         ],
+         "round": 8
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "billboard": {
+    "name": "Result",
+    "size": [
+     260,
+     60
+    ],
+    "offset": [
+     0,
+     5,
+     0
+    ],
+    "text": "اضغط على النرد!"
+   }
+  }
+ ],
+ "primaryPart": "Die",
+ "scripts": [
+  {
+   "name": "DiceRoll",
+   "source": "models/WeaponDice.server.lua"
+  }
+ ]
+}
