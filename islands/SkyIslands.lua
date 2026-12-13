@@ -151,6 +151,7 @@ return function()
 	path({ {126, 46}, {140, 55} })
 
 	-- boulders on the grass and river banks
+	task.wait(0.5)
 	for _ = 1, 22 do
 		local pos, mat = ground(R:NextNumber(-110, 110), R:NextNumber(-70, 70))
 		if pos and mat == M.Grass then T:FillBall(pos - UP, R:NextNumber(2.5, 4.5), M.Rock) end
@@ -163,6 +164,11 @@ return function()
 	end
 	T:FillBall(Vector3.new(4, TOP - 3, 40), 2.5, M.Rock)
 	T:FillBall(Vector3.new(-1, TOP - 3, -18), 2.2, M.Rock)
+
+	-- let the new terrain register before raycasting onto it
+	task.wait(0.5)
+	local tries0 = 0
+	while not ground(-45, 5) and tries0 < 20 do task.wait(0.25); tries0 += 1 end
 
 	-- 3) parts --------------------------------------------------------------
 	local WOOD = Color3.fromRGB(140, 95, 55)
