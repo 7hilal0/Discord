@@ -27,7 +27,7 @@
    "material": "SmoothPlastic",
    "transparency": 0.18,
    "reflectance": 0.08,
-   "anchored": false,
+   "anchored": true,
    "clickDetector": {
     "maxDistance": 40
    },
